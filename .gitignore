@@ -1,0 +1,17 @@
+# Ambiente virtual
+.lab-dio/
+.venv/
+venv/
+
+# Credenciais (nunca enviar para o GitHub)
+.env
+
+# Sessões locais do ADK
+.adk/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
